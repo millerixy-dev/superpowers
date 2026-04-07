@@ -101,6 +101,26 @@ To update:
 gemini extensions update superpowers
 ```
 
+### TRAE
+
+Tell TRAE:
+
+```
+Fetch and follow instructions from https://raw.githubusercontent.com/obra/superpowers/refs/heads/main/.trae/INSTALL.md
+```
+
+**Detailed docs:** [docs/README.trae.md](docs/README.trae.md)
+
+### TRAE-CN
+
+Tell TRAE-CN:
+
+```
+Fetch and follow instructions from https://raw.githubusercontent.com/obra/superpowers/refs/heads/main/.trae-cn/INSTALL.md
+```
+
+**Detailed docs:** [docs/README.trae-cn.md](docs/README.trae-cn.md)
+
 ### Verify Installation
 
 Start a new session in your chosen platform and ask for something that should trigger a skill (for example, "help me plan this feature" or "let's debug this issue"). The agent should automatically invoke the relevant superpowers skill.

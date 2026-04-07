@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "action": "inject-context",
+        "content": "using-superpowers"
+      }
+    ]
+  }
+}
