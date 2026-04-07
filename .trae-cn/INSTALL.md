@@ -11,7 +11,7 @@ Enable superpowers skills in TRAE-CN via native skill discovery. Just clone and 
 
 1. **Clone the superpowers repository:**
    ```bash
-   git clone https://github.com/obra/superpowers.git ~/.trae-cn/superpowers
+   git clone git@github.com:millerixy-dev/superpowers.git ~/.trae-cn/superpowers
    ```
 
 2. **Create the skills symlink:**
